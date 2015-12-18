@@ -6,7 +6,10 @@
 - [InfoWindow](InfoWindow)
 
 # Global methods
+- [load](load)
 
+# Global objects
+- [loaded](loaded)
 
 # Internals 
 (for contributors)

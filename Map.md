@@ -27,3 +27,11 @@ The names are self explanatory, if you want more details you can go on the Googl
 - __`idle`__
 - __`resize`__
 - __`tilesloaded`__
+
+## Allowed components as children
+
+- [Marker](Marker)
+- [Cluster](Cluster)
+- [InfoWindow](InfoWindow)
+
+__All non `vue-google-maps` components will be displayed after the map if you put them inside the Map component__

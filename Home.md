@@ -1,1 +1,1 @@
-Welcome to the vue-google-maps wiki!
+Click on the sidebar to choose your topic

@@ -15,18 +15,18 @@ If the map is not displayed make sure you have loaded `vue-google-maps` with a v
 
 The names are self explanatory, if you want more details you can go on the Google maps documentation these are just wrapper over them.
 
-- __`click`__
-- __`dblclick`__
-- __`rightclick`__
-- __`mousemove`__
-- __`mouseout`__
-- __`mouseover`__
-- __`drag`__
-- __`dragend`__
-- __`dragstart`__
-- __`idle`__
-- __`resize`__
-- __`tilesloaded`__
+- __`g-click`__
+- __`g-dblclick`__
+- __`g-rightclick`__
+- __`g-mousemove`__
+- __`g-mouseout`__
+- __`g-mouseover`__
+- __`g-drag`__
+- __`g-dragend`__
+- __`g-dragstart`__
+- __`g-idle`__
+- __`g-resize`__
+- __`g-tilesloaded`__
 
 ## Allowed components as children
 
@@ -35,3 +35,13 @@ The names are self explanatory, if you want more details you can go on the Googl
 - [InfoWindow](InfoWindow)
 
 __All non `vue-google-maps` components will be displayed after the map if you put them inside the Map component__
+
+## Examples 
+
+```vue
+
+<map
+  :center="{lat:0, lng:0}"
+  @g-click="clicked++"
+></map>
+```

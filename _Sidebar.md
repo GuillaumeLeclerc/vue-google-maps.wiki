@@ -5,6 +5,8 @@
 - [Cluster](Cluster)
 - [InfoWindow](InfoWindow)
 
+... More to come 
+
 # Global methods
 - [load](load)
 

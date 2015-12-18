@@ -1,3 +1,4 @@
 # Components
-[Map](Map)
-[Marker](Marker)
+
+- [Map](Map)
+- [Marker](Marker)

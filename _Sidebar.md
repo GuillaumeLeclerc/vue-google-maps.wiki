@@ -4,6 +4,7 @@
 - [Marker](Marker)
 - [Cluster](Cluster)
 - [InfoWindow](InfoWindow)
+- [Polyline](Polyline)
 
 ... More to come 
 

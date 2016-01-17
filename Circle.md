@@ -9,6 +9,7 @@ This component display a Google maps Polyline.
 - __draggable__ (1w)
 - __editable__ (1w)
 - __radius__ (2w)
+- __options__ (1w)
 
 ## Events
 

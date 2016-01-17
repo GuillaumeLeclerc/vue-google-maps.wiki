@@ -5,6 +5,8 @@
 - [Cluster](Cluster)
 - [InfoWindow](InfoWindow)
 - [Polyline](Polyline)
+- [Circle](Circle)
+- [Rectangle](Rectangle)
 
 ... More to come 
 

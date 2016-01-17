@@ -17,6 +17,7 @@ If the map is not displayed make sure you have loaded `vue-google-maps` with a v
 
 The names are self explanatory, if you want more details you can go on the Google maps documentation these are just wrapper over them.
 
+- __`g-bounds_changed`__
 - __`g-click`__
 - __`g-dblclick`__
 - __`g-rightclick`__

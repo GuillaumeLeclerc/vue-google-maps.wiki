@@ -1,10 +1,10 @@
 # Description
 
-This component display a Google maps Polyline.
+This component display a Google maps Circle.
 
 ## Properties
 
-- __bounds__ (1w)
+- __bounds__ (1w reversed. You can only read this property not write it !)
 - __center__ (2w)
 - __draggable__ (1w)
 - __editable__ (1w)

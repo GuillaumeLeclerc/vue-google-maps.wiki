@@ -1,4 +1,4 @@
-## `load(String apiKey)`
+## `load(String apiKey[, String apiVersion])`
 
 __Type__: function
 

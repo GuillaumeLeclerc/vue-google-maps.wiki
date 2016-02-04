@@ -1,4 +1,4 @@
-## `load(String apiKey[, String apiVersion])`
+## `load(String apiKey[, String apiVersion, Array additionnalLibraries])`
 
 __Type__: function
 

@@ -9,7 +9,7 @@ If the map is not displayed make sure you have loaded `vue-google-maps` with a v
 - __`center`__ (2w) : represent the center of the map and has this form : `{lat: number, lng: number}`
 - __`bounds`__ (2w) : represents the bounds of the map. If you set the bounds, the method `fitBounds` will be called on the underlying map
 - __`zoom`__ (2w) : represents the zoom level of the google maps and must be a positive integer
-- __`options`__ (1w) : this is the standard ma option object. Don't forget there is vue binding on all properties. If oyu change it then the map will update automatically!
+- __`options`__ (1w) : this is the standard ma option object. Don't forget there is vue binding on all properties. If you change it then the map will update automatically!
 - __`heading`__ (2w) : Not sure what it is (you should check the google maps documentation for this one
 - __`mapTypeId`__ (2w) : Represent the type of the map displayed. It can take multiple values and the four provided by google are : `hybrid`, `terrain`, `roadmap` and `satellite`. You can of course add yours. You will need access to the google object to do so. And you need google maps to be loaded in order to do this. You will need to import the `loaded` promise and then do `loaded.then(function() { /* the google object is defined now */})`
 

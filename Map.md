@@ -31,6 +31,16 @@ The names are self explanatory, if you want more details you can go on the Googl
 - __`g-resize`__
 - __`g-tilesloaded`__
 
+## Callable Methods
+
+Callable methods are a way to call methods on the underlying Google maps object. You can do it either by calling them on the map vue instance or sending an event `g-methodName`
+
+- __panBy__
+- __panTo__
+- __panToBounds__
+- __fitBounds__
+
+Fore more information on how these methods works please refer to the google API reference
 ## Allowed components as children
 
 - [Marker](Marker)

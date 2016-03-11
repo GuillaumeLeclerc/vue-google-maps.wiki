@@ -7,6 +7,7 @@
 - [Polyline](Polyline)
 - [Circle](Circle)
 - [Rectangle](Rectangle)
+- [PlaceInput](PlaceInput)
 
 ... More to come 
 

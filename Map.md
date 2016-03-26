@@ -7,7 +7,7 @@ If the map is not displayed make sure you have loaded `vue-google-maps` with a v
 ## Properties
 
 - __`center`__ (2w) : represent the center of the map and has this form : `{lat: number, lng: number}`
-- __`bounds`__ (2w) : represents the bounds of the map. If you set the bounds, the method `fitBounds` will be called on the underlying map
+- __`bounds`__ (2w) : represents the bounds of the map. To you set the bounds, call the method `fitBounds` on the underlying map or on the `Map` component
 - __`zoom`__ (2w) : represents the zoom level of the google maps and must be a positive integer
 - __`options`__ (1w) : this is the standard ma option object. Don't forget there is vue binding on all properties. If you change it then the map will update automatically!
 - __`heading`__ (2w) : Not sure what it is (you should check the google maps documentation for this one

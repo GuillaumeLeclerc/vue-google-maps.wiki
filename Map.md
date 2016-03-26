@@ -13,6 +13,9 @@ If the map is not displayed make sure you have loaded `vue-google-maps` with a v
 - __`heading`__ (2w) : Not sure what it is (you should check the google maps documentation for this one
 - __`mapTypeId`__ (2w) : Represent the type of the map displayed. It can take multiple values and the four provided by google are : `hybrid`, `terrain`, `roadmap` and `satellite`. You can of course add yours. You will need access to the google object to do so. And you need google maps to be loaded in order to do this. You will need to import the `loaded` promise and then do `loaded.then(function() { /* the google object is defined now */})`
 
+## Javascript Object Properties
+- __`vm.mapObject`__ : represents the internal `google.maps.Map` object.
+
 ## Events
 
 The names are self explanatory, if you want more details you can go on the Google maps documentation these are just wrapper over them.

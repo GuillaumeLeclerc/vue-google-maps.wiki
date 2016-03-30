@@ -2,6 +2,12 @@
 
 This component display a input field with auto completion for places from google API
 
+__Important__: Be sure you load the `places` library from google to make this component work
+
+```javascript
+load("token", version, ['places']);
+```
+
 ## Properties
 
 

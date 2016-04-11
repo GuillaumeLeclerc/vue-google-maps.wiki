@@ -40,3 +40,16 @@ All the properties are the ones from the Google map Marker object. Here is the l
 __Other components will be rendered as if they were not siblings of the Marker Component__
 
 
+## Setup custom icon for the markers
+
+Before you can add custom icons for your markers, you have to add `:icon.sync="m.icon"` to your marker component in your view.
+
+In your Javascript where you push the markers you need to add the icon url like this:
+```javascript
+//Push new markers on the map.
+this.markers.push(
+ {
+  icon: { url: '/your/url' }
+ }
+);
+```

@@ -1,6 +1,7 @@
 # Components
 
 - [Map](Map)
+- [MapComponent](MapComponent)
 - [Marker](Marker)
 - [Cluster](Cluster)
 - [InfoWindow](InfoWindow)

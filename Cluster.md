@@ -4,7 +4,7 @@ This is a container of [Marker](Marker) components. The only special behavior is
 
 This was implemented using [Maker Clusterer v3](https://googlemaps.github.io/js-marker-clusterer/docs/examples.html) you can check the documentation if you need more information about the parameters.
 
-If you don't have time to read their documentation you the more important property is the `gridSize` it defines how close two marker must be to be merged into a single one.
+If you don't have time to read their documentation, the more important property is the `gridSize` it defines how close two marker must be to be merged into a single one.
 
 ## Properties
 

@@ -9,7 +9,7 @@ You should not really need to use this but it exist just in case.
 ## Example
 
 ```javascript
-loaded.then(function(map) {
+loaded.then(function() {
   console.log('the google map library has been loaded');
 })
 ```

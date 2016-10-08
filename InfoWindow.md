@@ -27,7 +27,7 @@ You can see the examples below if you don't get it
 
 ```vue
 <marker :position:"{lat: 0, lng: 0}">
-  <info-window content="Hello you can use {{moustache}} expressions here ! "></infoWindow>
+  <info-window content="Hello you can use {{moustache}} expressions here ! "></info-window>
 </marker>
 ```
 

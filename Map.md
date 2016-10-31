@@ -15,6 +15,7 @@ If the map is not displayed make sure you have loaded `vue-google-maps` with a v
 
 ## Javascript Object Properties
 - __`vm.mapObject`__ : represents the internal `google.maps.Map` object.
+- __`vm.mapCreated`__ : a promise that is resolved to the `google.maps.Map` object when it is created.
 
 ## Events
 
